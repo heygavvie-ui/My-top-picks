@@ -1,27 +1,14 @@
-# My favorite finds: file map
+# My favorite finds
 
-Static shopping site, no build step. Open `index.html`.
+Static site, ready for GitHub Pages: `index.html`, `css/style.css`, `js/app.js`, `data/` and `images/`.
 
-| File | What's in it |
-|---|---|
-| `index.html` | Page structure only (search bar, filter panel, sections, outfit dialog) |
-| `styles.css` | All CSS, with section comments |
-| `data.js` | `items` (products, one per line) and `sets` (school / y2k looks). Edit this to add products |
-| `app.js` | All logic, with `// =====` section headers |
-| `images/` | Product, look and background images (referenced from `data.js` / `styles.css`) |
+**Put it on GitHub Pages**
+1. Create a repo and upload everything in this folder (only a handful of files).
+2. Settings, Pages, Deploy from a branch, `main` / root.
+3. Open `https://<you>.github.io/<repo>/`.
 
-## app.js sections
-1. Search, filters, `render()` (the main redraw, called after any state change)
-2. School fits / OOTD carousel (`renderFits`, `showFit`)
-3. `LOOK_TAGS` + `VOC`: style vocabulary that powers "More like this"
-4. Hint chips and hashtags
-5. Outfit builder (`SLOTS`, `buildRows`, `buildMenu`, `shuffleMatch`)
-6. Color variants (`colorOpts`, `addColors`)
-7. Looks, similar items, cards (`card`, `lookCard`, `renderSim`)
-8. Menu, buttons, startup (`render()` is called last)
+**Add products later (like a weekly catalog update):** add a drop folder (see `data/ADD-PRODUCTS.md`) using `add-drop.html`. Nothing else changes.
+`data/images-pack.js` holds the original photos in one file. Never edit or open it by hand.
 
-## State
-`view` = all | school | y2k | liked | sim. `st` = platform/audience/group/category filters. `favs` = liked items (localStorage `vf_favs`). `bOn` = builder slots switched on.
-
-## External files not included here
-`manifest.webmanifest`, `icon-192.png`, `apple-touch-icon.png`, `sw.js` (PWA bits, still referenced).
+Works on GitHub: shop, search + aesthetics, flip cards, collage, looks, dice stylist, hearts (saved on each phone), secret backup (tap the small affiliate line 5 times).
+Needs Claude (won't work on GitHub): shared Community, AI Style me / Style tips / name check.
